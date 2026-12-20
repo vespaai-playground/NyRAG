@@ -332,7 +332,7 @@ version = "4.15.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "soupsieve", version = "2.10", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11.5'" },
-    { name = "soupsieve", version = "4.1.5", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11.5'" },
+    { name = "soupsieve", version = "4.1.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11.5'" },
     { name = "typing-extensions" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/43/65/318323f98dbee45d42dff61d8f047181bc6f2268a9068cfad035a46be5af/beautifulsoup4-4.15.0.tar.gz", hash = "sha256:288e3ca7d54b06f2ac191970bc275c1939cb46d450b255bf6718b04aa37ab4f7", size = 632571, upload-time = "2026-06-07T16:44:20.453Z" }
@@ -1007,7 +1007,7 @@ dependencies = [
     { name = "anyio" },
     { name = "opentelemetry-api" },
     { name = "pydantic" },
-    { name = "starlette", version = "1.11.1", source = { registry = "https://pypi.org/simple" } },
+    { name = "starlette", version = "1.11.2", source = { registry = "https://pypi.org/simple" } },
     { name = "typing-extensions" },
     { name = "typing-inspection" },
 ]
@@ -1030,7 +1030,7 @@ wheels = [
 
 [[package]]
 name = "fastcore"
-version = "2.3.25"
+version = "2.3.27"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.13'",
@@ -1038,9 +1038,9 @@ resolution-markers = [
     "python_full_version >= '3.11.5' and python_full_version < '3.12'",
     "python_full_version >= '3.11' and python_full_version < '3.11.5'",
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/9f/cc/b24fe63d1844526d64462a34f582ead820708f2577e867e44254eb31b97e/fastcore-2.3.25.tar.gz", hash = "sha256:47f5eb6633a1cb0b44d3d5ee1a9917759c5c23202d65a9b6a097f056f00b9bcf", size = 166870, upload-time = "2026-12-19T04:57:21.473Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e9/16/c10f5ca8988474f8f7f4bb0c650af4fbccc77c939855fe40c3cba96228a0/fastcore-2.3.27.tar.gz", hash = "sha256:dda149dc0ec2f8b127782419552fc37d9109c2aa8cc4b414d6ba0e10fe229684", size = 168283, upload-time = "2026-12-20T03:34:35.43Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d4/05/b5367e43bfaab3d646917965dbf6bb96c829435eaebc073bd6b874f2b5c8/fastcore-2.3.25-py3-none-any.whl", hash = "sha256:01aeb02e77fe6a2df940978a0bc22c50aa3b1dc8ce34b8ce0f3c4371989f614a", size = 175272, upload-time = "2026-12-19T04:57:19.752Z" },
+    { url = "https://files.pythonhosted.org/packages/eb/04/eb65dc0ad3a1d90ea063363ac1743702573cfaaefe534f3e6e671bbe23ee/fastcore-2.3.27-py3-none-any.whl", hash = "sha256:503d4bf7ae9b755ebe53fad0ead6d331e2fab3d1d88500148e743a4dcba89425", size = 176696, upload-time = "2026-12-20T03:34:33.568Z" },
 ]
 
 [[package]]
@@ -2843,9 +2843,9 @@ dependencies = [
     { name = "scrapy", version = "2.20.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
     { name = "sentence-transformers" },
     { name = "soupsieve", version = "2.10", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11.5'" },
-    { name = "soupsieve", version = "4.1.5", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11.5'" },
+    { name = "soupsieve", version = "4.1.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11.5'" },
     { name = "starlette", version = "1.7.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
-    { name = "starlette", version = "1.11.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
+    { name = "starlette", version = "1.11.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
     { name = "uvicorn" },
     { name = "vespacli" },
 ]
@@ -3531,7 +3531,7 @@ dependencies = [
     { name = "certifi" },
     { name = "cryptography" },
     { name = "docker" },
-    { name = "fastcore", version = "2.3.25", source = { registry = "https://pypi.org/simple" } },
+    { name = "fastcore", version = "2.3.27", source = { registry = "https://pypi.org/simple" } },
     { name = "httpr" },
     { name = "httpx", extra = ["http2"] },
     { name = "jinja2" },
@@ -3558,7 +3558,7 @@ dependencies = [
     { name = "certifi" },
     { name = "cryptography" },
     { name = "docker" },
-    { name = "fastcore", version = "2.3.25", source = { registry = "https://pypi.org/simple" } },
+    { name = "fastcore", version = "2.3.27", source = { registry = "https://pypi.org/simple" } },
     { name = "httpr" },
     { name = "httpx", extra = ["http2"] },
     { name = "jinja2" },
@@ -4294,16 +4294,16 @@ wheels = [
 
 [[package]]
 name = "soupsieve"
-version = "4.1.5"
+version = "4.1.6"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.13'",
     "python_full_version == '3.12.*'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12'",
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/6a/1a/6be7f2948e3451db491bda7a8aaa4838d93c41953a3bc450ddba343b2038/soupsieve-4.1.5.tar.gz", hash = "sha256:ecf116ecab8a6e45683751760e7b0808a830695ee0323ccb297bb25cb2f40646", size = 193121, upload-time = "2026-12-12T18:35:43.733Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/57/81/cca525e61310a48ce0e1e52e91e6decd9dbdf3c2c349ff650a97fb401378/soupsieve-4.1.6.tar.gz", hash = "sha256:7bf8e1f92ffd3fffa5ed6e6bea5522ffebb7ea54e1d50e53552f3f5973bd6290", size = 206795, upload-time = "2026-12-19T16:47:36.533Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c5/3b/91a60d8304276888a5f4cbf0430de9d8fe68e5ac15e0721f858d368c4011/soupsieve-4.1.5-py3-none-any.whl", hash = "sha256:dc826c879da19a5f4bac5bc326dbf02972eaae9fb63da33737ffa176112e073e", size = 62697, upload-time = "2026-12-12T18:35:42.488Z" },
+    { url = "https://files.pythonhosted.org/packages/68/61/738a07f9d9db838bb0b81d3c99f3e0c812cbff141863174fcd6d5dea5517/soupsieve-4.1.6-py3-none-any.whl", hash = "sha256:85558f511c7d71e6695637939f3ff5997d54100abeca44df0d02903fe9368808", size = 66010, upload-time = "2026-12-19T16:47:35.489Z" },
 ]
 
 [[package]]
@@ -4324,7 +4324,7 @@ wheels = [
 
 [[package]]
 name = "starlette"
-version = "1.11.1"
+version = "1.11.2"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.13'",
@@ -4336,9 +4336,9 @@ dependencies = [
     { name = "anyio" },
     { name = "typing-extensions", marker = "python_full_version < '3.13'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/96/0a/b60362b536207417381ff19d5efe78628d4610247609f650c5c91f6b1318/starlette-1.11.1.tar.gz", hash = "sha256:7a64dce8da5876dbb8d5d2e973c1c46e72afcdaa1ad69635a8162913e60c3649", size = 2751180, upload-time = "2026-12-18T21:18:40.223Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/91/87/250059077b15ef8892c054aa12a5cf4c7dc9e546c5d91bc07ccfb04c6e56/starlette-1.11.2.tar.gz", hash = "sha256:1b1fea89bb142be4c71d5f5570ad4f113a418c5909c5bb351a69a041a4cd89dc", size = 2752172, upload-time = "2026-12-19T14:19:32.972Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/35/70/1534f824662a75d52de400e00ad5e83b1b8f9e9922fa7e691cb2188abbf7/starlette-1.11.1-py3-none-any.whl", hash = "sha256:46888dc77b765c260339ff1e0a60e99af9b3b7b2c99406f82659aa38d2fa289a", size = 81433, upload-time = "2026-12-18T21:18:38.121Z" },
+    { url = "https://files.pythonhosted.org/packages/4f/c5/fe416a5a1e7666ad242bfe3fc875a3e0bc41636d0dbe55392ea6cabdda36/starlette-1.11.2-py3-none-any.whl", hash = "sha256:90b90d0111f9dee1411d613b4a57efb31e6cd8c3f506efddd5f7b15dd32e1aa1", size = 81601, upload-time = "2026-12-19T14:19:31.431Z" },
 ]
 
 [[package]]
